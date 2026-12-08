@@ -10,8 +10,7 @@
         "WITH_LIBSODIUM": "ON",
         "WITH_TLS": "OFF",
         "BUILD_SHARED": "OFF",
-        "ENABLE_CPACK": "OFF",
-        "CMAKE_EXPERIMENTAL_GENERATE_SBOM": "ca494ed3-b261-4205-a01f-603c95e4cae0"
+        "ENABLE_CPACK": "OFF"
       }
     }
   ],
